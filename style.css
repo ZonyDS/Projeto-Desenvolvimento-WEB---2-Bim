@@ -1,0 +1,391 @@
+/* === ESTILOS GERAIS E RESET === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, sans-serif;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #0f172a;
+    background-color: #f8f9fa;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/*=== SEÇÃO HOME ===*/
+#home {
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#home h1, #home p {
+    position: relative;
+    z-index: 2;
+}
+
+#home h1 {
+    font-size: 40px;
+}
+
+#home p {
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 48px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #10b981, #059669);
+    border-radius: 2px;
+}
+
+/*===  SEÇÃO SOBRE ===*/
+.about-content {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-text p {
+    font-size: 17.6px;
+    margin-bottom: 15px;
+}
+
+.feature-img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 15px;
+    margin: 0 auto;
+    border: 2px solid #10504563;
+    object-fit: cover;
+}
+
+.feature { 
+    padding: 32px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+    transition: transform 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature i {
+    font-size: 40px;
+    color: #10b981;
+    margin-bottom: 16px;
+}
+
+.feature h3 {
+    font-size: 20.8px;
+    margin-bottom: 8px;
+}
+
+.feature p {
+}
+
+/*=== SEÇÃO DE CURSOS (SERVICES) ===*/
+.service-card {
+    padding: 48px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-card h3 {
+    font-size: 28.8px;
+    margin-bottom: 16px;
+}
+
+.service-card p {
+    font-size: 17.6px;
+    margin-bottom: 32px;
+}
+
+.service-features {
+    list-style: none;
+    text-align: left;
+}
+
+.service-features li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.service-features i {
+    color: #10b981;
+    font-size: 14.4px;
+}
+
+/* Estilização do preço dentro do card de serviço */
+.service-price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #10b981; /* Cor de destaque verde */
+    margin-top: 24px;
+    margin-bottom: 24px;
+    border-top: 1px solid #dee2e6; /* Linha separadora */
+    padding-top: 24px;
+}
+
+/* Ajuste no logo da linguagem no card de serviço */
+.service-card .lang-icon {
+    width: 50px;
+    height: auto;
+    margin-bottom: 24px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    filter: drop-shadow(0 0 5px rgba(16, 185, 129, 0.5));
+    transition: transform 0.3s ease;
+}
+
+.service-card .lang-icon:hover {
+    transform: scale(1.1);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.video-container video, .video-container iframe {
+    width: 100%;
+    height: auto;
+    border: none;
+}
+
+.video-container figcaption {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*===  SEÇÃO DE CONTATO ===*/
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    max-width: 24rem;
+    width: 100%;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.625rem;
+    border: 1px solid #dee2e6;
+    width: 100%;
+    min-height: 3.125rem;
+    text-align: center;
+}
+
+.contact-item:hover {
+    background: #e9ecef;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: #10b981;
+    width: 2.5rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.contact-item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    text-align: center;
+}
+
+.contact-item p {
+    text-align: center;
+}
+
+.contact-form {
+    padding: 32px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #10b981;
+}
+
+.contact-form .form-control {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.contact-form .form-control:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.25);
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.radio-option:hover {
+    border-color: #10b981;
+}
+
+.radio-custom {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #dee2e6;
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: 1;
+}
+
+.footer-section h3 {
+    margin-bottom: 16px;
+    color: #10b981;
+    text-align: center;
+}
+
+.footer-section p {
+    line-height: 1.6;
+}
+
+.codemaster-section {
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    border: 1px solid #dee2e6;
+}
+
+.social-link:hover {
+    background: #10b981;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 32px;
+    border-top: 1px solid #dee2e6;
+}

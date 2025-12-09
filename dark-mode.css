@@ -1,0 +1,119 @@
+body[data-bs-theme="dark"] {
+    background-color: #121212;
+    color: #e2e8f0; /* Lighter text color for readability */
+}
+
+/* Navbar */
+body[data-bs-theme="dark"] .navbar,
+body[data-bs-theme="dark"] .bg-body-tertiary {
+    background-color: #1e293b !important;
+}
+
+body[data-bs-theme="dark"] .navbar-brand,
+body[data-bs-theme="dark"] .nav-link,
+body[data-bs-theme="dark"] .dropdown-item {
+    color: #e2e8f0 !important;
+}
+
+body[data-bs-theme="dark"] .dropdown-menu {
+    background-color: #334155;
+}
+
+/* General Section Styles */
+body[data-bs-theme="dark"] .section-title {
+    color: #e2e8f0;
+}
+
+body[data-bs-theme="dark"] p,
+body[data-bs-theme="dark"] li,
+body[data-bs-theme="dark"] .about-text p,
+body[data-bs-theme="dark"] .feature p,
+body[data-bs-theme="dark"] .service-card p,
+body[data-bs-theme="dark"] .contact-item p,
+body[data-bs-theme="dark"] .footer-section p,
+body[data-bs-theme="dark"] .footer-bottom p {
+    color: #94a3b8;
+}
+
+body[data-bs-theme="dark"] h1,
+body[data-bs-theme="dark"] h2,
+body[data-bs-theme="dark"] h3,
+body[data-bs-theme="dark"] h4,
+body[data-bs-theme="dark"] h5,
+body[data-bs-theme="dark"] h6 {
+    color: #e2e8f0;
+}
+
+/* Home Section */
+body[data-bs-theme="dark"] #home {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    color: #e2e8f0;
+}
+
+/* Feature and Service Cards */
+body[data-bs-theme="dark"] .feature,
+body[data-bs-theme="dark"] .service-card,
+body[data-bs-theme="dark"] .pricing-card {
+    background: #334155;
+    border-color: #475569;
+}
+
+body[data-bs-theme="dark"] .service-card {
+     background: linear-gradient(135deg, #334155 0%, #475569 100%);
+     border-color: #64748b;
+}
+
+
+/* Contact Form */
+body[data-bs-theme="dark"] .contact-form {
+    background: #334155;
+    border-color: #475569;
+}
+
+body[data-bs-theme="dark"] .contact-form .form-group label {
+    color: #e2e8f0;
+}
+
+body[data-bs-theme="dark"] .contact-form input,
+body[data-bs-theme="dark"] .contact-form textarea {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+body[data-bs-theme="dark"] .radio-option {
+    background: #1e293b;
+    border-color: #475569;
+    color: #e2e8f0;
+}
+
+body[data-bs-theme="dark"] .radio-option:hover {
+    border-color: #10b981;
+    background: #334155;
+}
+
+body[data-bs-theme="dark"] .radio-custom {
+    border-color: #475569;
+}
+
+
+body[data-bs-theme="dark"] .contact-item {
+    background: #334155;
+    border-color: #475569;
+}
+
+/* Footer */
+body[data-bs-theme="dark"] .footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+}
+
+body[data-bs-theme="dark"] .social-link {
+    background: #334155;
+    border-color: #475569;
+    color: #e2e8f0;
+}
+
+body[data-bs-theme="dark"] .footer-bottom {
+    border-top: 1px solid #1e293b;
+}
